@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STUDY HUB PRO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="login-container" id="loginPage">
+    <div class="login-box">
+      <h1>STUDY HUB PRO</h1>
+      <p>Your Smart Study Partner 🎓</p>
+      <form id="loginForm">
+        <input type="email" id="email" placeholder="Enter Email" required>
+        <input type="password" id="password" placeholder="Enter Password" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="homePage" hidden>
+    <header>
+      <h2>STUDY HUB PRO</h2>
+      <button id="logoutBtn">Logout</button>
+    </header>
+
+    <nav>
+      <button onclick="showSection('home')">Home</button>
+      <button onclick="showSection('subjects')">Subjects</button>
+      <button onclick="showSection('notes')">Notes</button>
+      <button onclick="showSection('quiz')">Quiz</button>
+    </nav>
+
+    <main>
+      <section id="home" class="page">
+        <h1>Welcome Student! 👋</h1>
+        <p>Learn • Practice • Grow</p>
+        <div class="cards">
+          <div class="card">📚<h3>Subjects</h3><p>Study your subjects.</p></div>
+          <div class="card">📝<h3>Notes</h3><p>Read study notes.</p></div>
+          <div class="card">🎯<h3>Quiz</h3><p>Practice your knowledge.</p></div>
+        </div>
+      </section>
+
+      <section id="subjects" class="page" hidden>
+        <h1>My Subjects</h1>
+        <p>Mathematics • English • Computer • Business</p>
+      </section>
+
+      <section id="notes" class="page" hidden>
+        <h1>Study Notes</h1>
+        <p>Your notes will appear here.</p>
+      </section>
+
+      <section id="quiz" class="page" hidden>
+        <h1>Online Quiz</h1>
+        <p>Quiz section coming soon.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
